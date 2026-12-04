@@ -2,7 +2,7 @@
 type: lecture
 date: 2026-11-24T13:10:00
 title: "Lecture 11: Autoencoding and VAEs"
-tldr: "AEs I"
+tldr: "AEs"
 stat: lec
 # for lectures stat: lec
 description: We discuss the problem of representation. We see that using symmetric encoder and decoder we can learn an efficient representation known as latent. This is indeed a nonlinear version of the PCA. We look into vanilla, sparse, and denoising AEs and understand their functionality. We also discuss the special case of Variational AEs which enables us to sample from data distribution. This makes us capable of generating new data samples. 
